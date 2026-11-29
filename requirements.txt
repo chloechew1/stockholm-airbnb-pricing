@@ -1,0 +1,9 @@
+pandas
+numpy
+matplotlib
+seaborn
+geopandas
+scikit-learn
+lightgbm
+shap
+jupyter
