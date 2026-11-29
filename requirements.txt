@@ -7,3 +7,5 @@ scikit-learn
 lightgbm
 shap
 jupyter
+langdetect
+vaderSentiment
