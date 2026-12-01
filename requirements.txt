@@ -2,7 +2,7 @@ pandas
 numpy
 matplotlib
 seaborn
-geopandas
+plotly
 scikit-learn
 lightgbm
 shap
